@@ -1,0 +1,114 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgentQ | Autonomous AI Intermediary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand">
+            <h1>Agent<span>Q</span></h1>
+            <p>The Autonomous AI Intermediary for Freelance Payments</p>
+        </div>
+        <nav class="site-nav">
+            <a href="#challenge">Challenge</a>
+            <a href="#objective">Objective</a>
+            <a href="#pillars">Core Pillars</a>
+            <a href="#vision">Vision</a>
+            <a href="#criteria">Criteria</a>
+        </nav>
+        <div class="header-actions">
+            <button class="cta" onclick="scrollToSection('pillars')">Explore the Pillars</button>
+            <button class="cta cta--primary" onclick="showRolePopup()">Get Started</button>
+        </div>
+    </header>
+
+    <main class="content">
+        <section id="challenge" class="panel">
+            <h2>The Challenge: The Friction of Manual Intermediation</h2>
+            <p>In the current freelance landscape, the “Trust Gap” between employers and independent contractors is managed through manual escrow systems or third‑party platforms that require intensive human oversight.</p>
+            <ul>
+                <li>Employers struggle to translate complex needs into actionable milestones.</li>
+                <li>Freelancers face payment uncertainty and subjective work evaluations.</li>
+                <li>Lack of objective, real‑time oversight often leads to payment delays, project abandonment, and unresolved disputes.</li>
+            </ul>
+        </section>
+
+        <section id="objective" class="panel panel--alt">
+            <h2>The Objective</h2>
+            <p><strong>Develop an Autonomous AI Payment & Project Agent.</strong> The goal is to architect an AI Intermediary that serves as a neutral, intelligent bridge between employers and freelancers.</p>
+            <p>This agent will function as a project manager, financial custodian, and quality assurance officer—ensuring that capital is only exchanged for verified value.</p>
+        </section>
+
+        <section id="pillars" class="panel">
+            <h2>Core Functional Pillars</h2>
+            <div class="pillar">
+                <h3>Intelligent Requirement Analysis</h3>
+                <p>The agent must ingest employer specifications, analyze project scope, and autonomously generate a structured technical roadmap with clear, time‑bound milestones and checklists.</p>
+            </div>
+            <div class="pillar">
+                <h3>Autonomous Escrow & Liquidity Management</h3>
+                <p>The agent acts as a secure vault, receiving total project funds upfront. It facilitates automated micro‑payouts upon milestone completion and manages a final "success fee" upon total project delivery.</p>
+            </div>
+            <div class="pillar">
+                <h3>Automated Quality Assurance (AQA)</h3>
+                <p>Using advanced LLMs or domain‑specific analysis, the agent evaluates submitted work to determine if milestones are:</p>
+                <ul>
+                    <li><strong>Fully Completed</strong>: Triggering immediate payment.</li>
+                    <li><strong>Partially Completed</strong>: Triggering feedback or pro‑rated releases.</li>
+                    <li><strong>Unmet</strong>: Initiating a refund protocol for the employer.</li>
+                </ul>
+            </div>
+            <div class="pillar">
+                <h3>The Professional Fidelity Index (PFI)</h3>
+                <p>To ensure long‑term ecosystem health, the system maintains a dynamic reputation score for freelancers. Similar to a credit score, the PFI is calculated based on historical milestone accuracy, deadline adherence, and autonomous quality assessments.</p>
+            </div>
+        </section>
+
+        <section id="vision" class="panel panel--alt">
+            <h2>The Vision</h2>
+            <p>By removing human bias and administrative lag from the payment cycle, this system aims to create a “frictionless work” environment. It protects employer capital through automated refund logic and rewards high‑performing freelancers with instant liquidity and a verifiable, merit‑based reputation.</p>
+        </section>
+
+        <section id="criteria" class="panel">
+            <h2>Technical Evaluation Criteria</h2>
+            <ul class="criteria">
+                <li><strong>NLP Precision</strong>: How accurately can the agent decompose vague employer prompts into technical checklists?</li>
+                <li><strong>Verification Logic</strong>: The robustness of the AI’s “definition of done” for various deliverables (code, content, design).</li>
+                <li><strong>Financial Integrity</strong>: The security of the automated payout and refund triggers.</li>
+                <li><strong>Scoring Accuracy</strong>: The fairness and transparency of the PFI (Credit Score) algorithm.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Built as a concept prototype for an Autonomous AI Intermediary.</p>
+        <p>© 2026 AgentQ • Designed for frictionless freelance collaboration</p>
+    </footer>
+
+    <!-- Role Selection Popup -->
+    <div id="rolePopup" class="popup" aria-hidden="true">
+        <div class="popup-dialog">
+            <div class="popup-content">
+                <h2>Welcome to AgentQ</h2>
+                <p>Please select your role to continue:</p>
+
+                <div class="role-options">
+                    <button class="role-btn" onclick="selectRole('freelancer')">
+                        <h3>Freelancer</h3>
+                        <p>Build & Earn</p>
+                    </button>
+                    <button class="role-btn" onclick="selectRole('client')"> 
+                        <h3>Client</h3>
+                        <p>Hire & Fund</p>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
